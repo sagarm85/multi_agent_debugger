@@ -1,0 +1,19 @@
+# Core multi-agent framework
+crewai==0.3.0
+
+# LangChain integration for local LLMs
+langchain==0.1.0
+langchain-ollama==0.1.0
+
+# Ollama local LLM provider
+ollama==1.0.0
+
+# AWS SDK for DAG / MSK triggers (optional)
+boto3==1.26.148
+
+# Pydantic for task/agent validation
+pydantic==2.2.0
+
+# Utilities
+rich==13.3.5
+typing-extensions==4.9.0

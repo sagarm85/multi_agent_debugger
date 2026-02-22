@@ -1,0 +1,3 @@
+```
+ERROR [2023-04-15 16:22:10] {JobTracker} Task with jobid 'job_1723' failed to report success after 180 seconds. Attempt #2 of retrying the task execution due to failure in processing data partition [partitionId=9, filePath=/data/sales_records].
+```

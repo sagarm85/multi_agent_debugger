@@ -1,0 +1,4 @@
+Job aborted due to stage failure: Task 3 in stage 15.0 failed 4 times.
+ExecutorLostFailure (executor 5 exited caused by one of the running tasks)
+Caused by: java.lang.OutOfMemoryError: Java heap space
+
